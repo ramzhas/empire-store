@@ -1,1 +1,76 @@
 
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#111111">
+  <title>EMPIRE — Fashion Store</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="header">
+    <a class="logo" href="index.html">EMPIRE<span>.</span></a>
+    <button class="cart-button" id="cart-toggle">
+      Корзина <span id="cart-count">0</span>
+    </button>
+  </header>
+
+  <main>
+    <section class="hero">
+      <p class="eyebrow">FASHION WITHOUT LIMITS</p>
+      <h1>YOUR STYLE.<br>YOUR EMPIRE.</h1>
+      <p>Одежда и обувь для твоего образа.</p>
+      <a href="#catalog" class="main-button">СМОТРЕТЬ КАТАЛОГ</a>
+    </section>
+
+    <section class="catalog section" id="catalog">
+      <div class="section-heading">
+        <p class="eyebrow">EMPIRE COLLECTION</p>
+        <h2>КАТАЛОГ</h2>
+      </div>
+
+      <input id="search" class="search"
+        type="search" placeholder="Поиск одежды и обуви...">
+
+      <div class="filters">
+        <button class="filter active" data-category="Все">Все</button>
+        <button class="filter" data-category="Одежда">Одежда</button>
+        <button class="filter" data-category="Обувь">Обувь</button>
+      </div>
+
+      <div id="products" class="products"></div>
+    </section>
+
+    <section class="cart-section section" id="cart">
+      <div class="section-heading">
+        <p class="eyebrow">YOUR SELECTION</p>
+        <h2>КОРЗИНА</h2>
+      </div>
+      <div id="cart-items"></div>
+      <div class="cart-total">
+        <span>Итого</span>
+        <strong id="cart-total">0 ₽</strong>
+      </div>
+      <p id="wholesale-note" class="muted">
+        Оптовые цены доступны от 3 товаров.
+      </p>
+      <button id="checkout" class="main-button full">
+        ЗАКАЗАТЬ ЧЕРЕЗ TELEGRAM
+      </button>
+    </section>
+  </main>
+
+  <footer>
+    <a class="logo" href="#">EMPIRE<span>.</span></a>
+    <p>FASHION WITHOUT LIMITS</p>
+    <p>Доставка по России · Цены в рублях</p>
+    <a href="https://t.me/TheEmpireShopBot">
+      Telegram-магазин
+    </a>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
+
