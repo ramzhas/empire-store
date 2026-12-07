@@ -1,4 +1,10 @@
+const SUPABASE_URL = "ВСТАВЬ_PROJECT_URL";
+const SUPABASE_KEY = "ВСТАВЬ_PUBLISHABLE_KEY";
 
+const supabaseClient = window.supabase.createClient(
+  SUPABASE_URL,
+  SUPABASE_KEY
+);
 const BOT = "TheEmpireShopBot";
 const STORAGE = "empire_products";
 const CART_STORAGE = "empire_cart";
