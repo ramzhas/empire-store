@@ -1,0 +1,63 @@
+
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>EMPIRE — Admin</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="header">
+    <a class="logo" href="index.html">EMPIRE<span>.</span></a>
+    <a href="index.html">Открыть магазин →</a>
+  </header>
+
+  <main class="section">
+    <p class="eyebrow">CONTROL PANEL</p>
+    <h1>АДМИН-ПАНЕЛЬ</h1>
+
+    <form id="product-form">
+      <input type="hidden" id="product-id">
+
+      <p>Название товара</p>
+      <input class="search" id="name"
+        placeholder="Например, Oversize Hoodie" required>
+
+      <p>Категория</p>
+      <select class="search" id="category">
+        <option value="Одежда">Одежда</option>
+        <option value="Обувь">Обувь</option>
+      </select>
+
+      <p>Розничная цена (₽)</p>
+      <input class="search" id="price"
+        type="number" min="0" required>
+
+      <p>Оптовая цена (₽, необязательно)</p>
+      <input class="search" id="wholesale-price"
+        type="number" min="0" placeholder="Например, 4000">
+
+      <p>Ссылка на фотографию</p>
+      <input class="search" id="image"
+        type="url" placeholder="https://...">
+
+      <p>Размеры через запятую</p>
+      <input class="search" id="sizes"
+        placeholder="S, M, L, XL" required>
+
+      <button class="main-button full" type="submit">
+        СОХРАНИТЬ ТОВАР
+      </button>
+      <button class="filter full" type="button" id="reset">
+        ОЧИСТИТЬ ФОРМУ
+      </button>
+    </form>
+
+    <h2>ТОВАРЫ МАГАЗИНА</h2>
+    <div id="admin-products"></div>
+  </main>
+
+  <script src="admin.js"></script>
+</body>
+</html>
